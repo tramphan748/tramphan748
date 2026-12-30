@@ -1,6 +1,6 @@
 ![Hi, I'm Tram Phan. Data Analyst / Analytics Engineer in Ho Chi Minh City, Vietnam](banner.png)
 
-I'm a data analyst at **Doctor Anywhere**, a healthcare and insurtech company in Southeast Asia. I work remotely from Ho Chi Minh City with a team in Singapore. Most of my week is analytics engineering: dbt models on BigQuery, Looker dashboards, and checking that our numbers match Finance's.
+I'm a data analyst at **Doctor Anywhere**, a healthcare and insurtech company in Southeast Asia. I work remotely from Ho Chi Minh City with a team in Singapore.
 
 ### At work
 - Moved 30+ dashboards from Tableau to Looker and checked each one against the old version
@@ -31,10 +31,11 @@ My work code is private, so the projects below are my own.
 
 ![Python](https://img.shields.io/badge/Python-e4572e?style=flat-square&logo=python&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-e4572e?style=flat-square)
+![Excel](https://img.shields.io/badge/Excel-e4572e?style=flat-square)
 ![Apps Script](https://img.shields.io/badge/Apps_Script-e4572e?style=flat-square&logo=googleappsscript&logoColor=white)
 ![Google ADK](https://img.shields.io/badge/Google_ADK-e4572e?style=flat-square&logo=google&logoColor=white)
 
-**Learning now:** Docker, data ingestion in Python, orchestration
+**Learning now:** data engineering, advanced Python, orchestration, MLOps
 
 ### Contact
 [LinkedIn](https://linkedin.com/in/tramhongphan) · [tramphan748@gmail.com](mailto:tramphan748@gmail.com)
