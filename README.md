@@ -1,27 +1,40 @@
-<h1 align="center">Hi 👋, I'm Tram Phan</h1>
-<h3 align="center">A passionate data analyst from Vietnam.</h3>
-<img align="right" alt="Coding" width = 400 src="https://i.pinimg.com/originals/fc/71/63/fc71635c7f1b09ed30413f59bb749582.gif">
+![Hi, I'm Tram Phan. Data Analyst / Analytics Engineer in Ho Chi Minh City, Vietnam](banner.png)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tramphan748&label=Profile%20views&color=0e75b6&style=flat" alt="tramphan748" /> </p>
+I'm a data analyst at **Doctor Anywhere**, a healthcare and insurtech company in Southeast Asia. I work remotely from Ho Chi Minh City with a team in Singapore. Most of my week is analytics engineering: dbt models on BigQuery, Looker dashboards, and checking that our numbers match Finance's.
 
-- 🌱 I’m currently learning **Cloud, AWS, Generative AI**
+### At work
+- Moved 30+ dashboards from Tableau to Looker and checked each one against the old version
+- Built one churn definition for six services, as dbt models and a company-wide dashboard
+- Share the data team's on-call rotation, with about 20 production incidents handled so far
 
-- 💬 Ask me about **Python, SQL, Tableau, Power BI, Machine learning, Deep learning, LLMs and Statistics**
+My work code is private, so the projects below are my own.
 
-- 📫 How to reach me **tramphan748@gmail.com**
+### Projects
+| Project | What it is | Built with |
+|---|---|---|
+| [Multimodal Sarcasm Detection](https://github.com/tramphan748/Multimodal-Sarcasm-Detection) | Model code for an IEA/AIE 2025 paper on Vietnamese social media posts. I'm a co-author. | PyTorch, Hugging Face |
+| [NTViz](https://github.com/tramphan748/lida_streamlit_app) | Ask a question in plain English, get a chart. I added Gemini support in a [fork of llmx](https://github.com/tramphan748/llmx-gemini). | Streamlit, Microsoft LIDA |
+| [Customer segmentation](https://github.com/tramphan748/Data-Science-in-Marketing) | Groups e-commerce customers by how they buy, with K-Means and PCA. | Python, scikit-learn |
+| [Linear programming solver](https://github.com/tramphan748/linear-programming-solver) | Solves the same problem with CVXOPT and the graphical method, to compare the two. | Python, CVXOPT |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/tramhongphan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tramhongphan" height="30" width="40" /></a>
-<a href="https://fb.com/hongtramphann" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="hongtramphann" height="30" width="40" /></a>
-<a href="https://instagram.com/htram.p" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="htram.p" height="30" width="40" /></a>
-</p>
+### Tools
+**Main stack**
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+![SQL](https://img.shields.io/badge/SQL-1f4d3a?style=flat-square)
+![BigQuery](https://img.shields.io/badge/BigQuery-1f4d3a?style=flat-square&logo=googlebigquery&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-1f4d3a?style=flat-square)
+![Looker](https://img.shields.io/badge/Looker_%2F_LookML-1f4d3a?style=flat-square&logo=looker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1f4d3a?style=flat-square&logo=git&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-1f4d3a?style=flat-square&logo=claude&logoColor=white)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tramphan748&show_icons=true&locale=en&layout=compact" alt="tramphan748" /></p>
+**Also used**
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tramphan748&show_icons=true&locale=en" alt="tramphan748" /></p>
+![Python](https://img.shields.io/badge/Python-e4572e?style=flat-square&logo=python&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-e4572e?style=flat-square)
+![Apps Script](https://img.shields.io/badge/Apps_Script-e4572e?style=flat-square&logo=googleappsscript&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google_ADK-e4572e?style=flat-square&logo=google&logoColor=white)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tramphan748&" alt="tramphan748" /></p>
+**Learning now:** Docker, data ingestion in Python, orchestration
+
+### Contact
+[LinkedIn](https://linkedin.com/in/tramhongphan) · [tramphan748@gmail.com](mailto:tramphan748@gmail.com)
